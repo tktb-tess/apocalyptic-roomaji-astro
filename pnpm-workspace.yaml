@@ -1,9 +1,9 @@
-
-minimumReleaseAge: 2880
+minimumReleaseAge: 4320
 
 minimumReleaseAgeExclude:
   - '@tktb-tess/*'
 
 allowBuilds:
-  esbuild: true
   sharp: true
+
+engineStrict: true

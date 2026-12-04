@@ -1,3 +1,5 @@
+@layer properties, theme, base, components, utilities;
+@import 'https://api.tktb-tess.dev/fonts/Inter/font-face.css';
 @import 'tailwindcss';
 
 @font-face {
@@ -14,12 +16,12 @@
 
 @theme {
   --font-sans:
-    'Inter-Variable', 'Arial', 'Helvetica Neue', 'noto-sans-jp',
+    'inter-variable', 'Arial', 'Helvetica Neue', 'noto-sans-jp',
     'BIZ UDPGothic', 'Hiragino Kaku Gothic ProN', 'Hiragino Sans', sans-serif,
     'Segoe UI', 'Yu Gothic UI';
 
   --font-title:
-    'Inter-Variable', 'Arial', 'Helvetica Neue', 'noto-sans-jp-for-title',
+    'inter-variable', 'Arial', 'Helvetica Neue', 'noto-sans-jp-for-title',
     'Noto Sans JP', 'BIZ UDPGothic', 'Hiragino Kaku Gothic ProN',
     'Hiragino Sans', sans-serif, 'Segoe UI', 'Yu Gothic UI';
 
