@@ -7,7 +7,7 @@
     "erasableSyntaxOnly": true,
     "noUnusedLocals": true,
     "noUnusedParameters": true,
-    "allowJs":true,
+    "allowJs": true,
     "checkJs": true
   },
   "include": ["src", "plugin", "*.config.ts", "astro.config.mjs"]

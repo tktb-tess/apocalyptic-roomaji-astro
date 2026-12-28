@@ -1,11 +1,11 @@
 {
   "name": "apocalyptic-roomaji-astro",
-  "type": "module",
   "version": "0.1.0",
   "private": true,
   "files": [
     "dist"
   ],
+  "type": "module",
   "scripts": {
     "dev": "astro dev",
     "build": "astro build",

@@ -12,13 +12,11 @@ const { desc, title } = Astro.props.frontmatter;
 const path = Astro.originPathname;
 ---
 
-<html lang='ja'>
+<html lang="ja">
   <Head {title} {path} description={desc} />
   <body>
     <header>
-      <h1 id='title'>
-        {title}
-      </h1>
+      <h1 id="title">{title}</h1>
     </header>
     <aside class="lside"></aside>
     <main>
