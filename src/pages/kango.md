@@ -1,7 +1,7 @@
 ---
 layout: ../layouts/BaseLayout.astro
 title: 漢語
-desc: かんごー
+description: かんごー
 ---
 
 [戻る](/.)

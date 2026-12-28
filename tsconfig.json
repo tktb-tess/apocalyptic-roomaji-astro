@@ -7,8 +7,13 @@
     "erasableSyntaxOnly": true,
     "noUnusedLocals": true,
     "noUnusedParameters": true,
+    "noPropertyAccessFromIndexSignature": true,
+    "exactOptionalPropertyTypes": true,
     "allowJs": true,
-    "checkJs": true
+    "checkJs": true,
+    "paths": {
+      "$/*": ["./src/*"]
+    }
   },
   "include": ["src", "plugin", "*.config.ts", "astro.config.mjs"]
 }

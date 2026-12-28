@@ -17,6 +17,7 @@ const mdProcessor = unified({
 
 // https://astro.build/config
 export default defineConfig({
+  site: 'https://shuuro.tktb-tess.dev',
   output: 'static',
   trailingSlash: 'always',
   vite: { plugins: [tailwindcss()] },

@@ -1,7 +1,7 @@
 ---
 layout: ../layouts/BaseLayout.astro
 title: アクセント
-desc: あくせんと♡
+description: あくせんと♡
 ---
 
 [戻る](/.)

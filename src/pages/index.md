@@ -2,7 +2,7 @@
 layout: ../layouts/BaseLayout.astro
 title: 終末式ローマ字 «Syuğmatusǐkiro–mázi»
 isIndex: true
-desc: 終わりのローマ字
+description: 終わりのローマ字
 ---
 
 <p class="text-caution text-center font-semibold">※リニューアル中。このページの情報は古いかもしれないのであしからず。</p>

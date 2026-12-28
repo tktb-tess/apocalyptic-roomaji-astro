@@ -1,7 +1,7 @@
 ---
 layout: ../layouts/BaseLayout.astro
 title: 名詞
-desc: めーしー
+description: めーしー
 ---
 
 [戻る](/.)

@@ -1,7 +1,7 @@
 ---
 layout: ../layouts/BaseLayout.astro
 title: 和語
-desc: わごー
+description: わごー
 ---
 
 [戻る](/.)

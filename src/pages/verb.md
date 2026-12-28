@@ -1,7 +1,7 @@
 ---
 layout: ../layouts/BaseLayout.astro
 title: 動詞
-desc: どーしー
+description: どーしー
 ---
 
 [戻る](/.)

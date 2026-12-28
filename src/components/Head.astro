@@ -1,11 +1,8 @@
 ---
 import OGP from './OGP.astro';
+import type { PageData } from '$/modules/decl';
 
-interface Props {
-  title: string;
-  path: string;
-  description?: string;
-}
+type Props = PageData;
 
 const { title, path, description } = Astro.props;
 ---

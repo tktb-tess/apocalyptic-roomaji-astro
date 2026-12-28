@@ -1,9 +1,7 @@
 ---
-interface Props {
-  path: string;
-  title: string;
-  description?: string;
-}
+import type { PageData } from '$/modules/decl';
+
+type Props = PageData;
 
 const { path, title, description = title } = Astro.props;
 const baseURL = `https://shuuro.tktb-tess.dev`;

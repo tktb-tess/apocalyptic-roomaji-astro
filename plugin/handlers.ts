@@ -58,8 +58,8 @@ const tcHandler = (tc: Mdast.TableCell, tag: 'td' | 'th') => {
       return Number.isFinite(n) && n >= 0 ? n : 1;
     };
 
-    const rowspan = parse(ph.attributes?.r ?? '1');
-    const colspan = parse(ph.attributes?.c ?? '1');
+    const rowspan = parse(ph.attributes?.['r'] ?? '1');
+    const colspan = parse(ph.attributes?.['c'] ?? '1');
 
     if (rowspan === 0 || colspan === 0) {
       return null;
