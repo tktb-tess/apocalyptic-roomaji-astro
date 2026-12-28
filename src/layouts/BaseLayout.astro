@@ -7,7 +7,7 @@ import type { PageData } from '$/modules/decl';
 type Props = MarkdownLayoutProps<PageData>;
 
 const { description, title } = Astro.props.frontmatter;
-const path = Astro.originPathname;
+const path = Astro.url.pathname;
 ---
 
 <html lang="ja">

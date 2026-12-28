@@ -1,5 +1,5 @@
 ---
-layout: ../layouts/BaseLayout.astro
+layout: $/layouts/BaseLayout.astro
 title: 名詞
 description: めーしー
 ---

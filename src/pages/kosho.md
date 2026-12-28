@@ -1,5 +1,5 @@
 ---
-layout: ../layouts/BaseLayout.astro
+layout: $/layouts/BaseLayout.astro
 title: 「こうしょう」の書き分け
 description: こうしょうって200種類あるねん
 ---

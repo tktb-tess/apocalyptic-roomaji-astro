@@ -1,5 +1,5 @@
 ---
-layout: ../layouts/BaseLayout.astro
+layout: $/layouts/BaseLayout.astro
 title: 和語
 description: わごー
 ---

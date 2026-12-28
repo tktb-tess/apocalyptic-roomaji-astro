@@ -1,5 +1,5 @@
 ---
-layout: ../layouts/BaseLayout.astro
+layout: $/layouts/BaseLayout.astro
 title: 終末式ローマ字 «Syuğmatusǐkiro–mázi»
 isIndex: true
 description: 終わりのローマ字

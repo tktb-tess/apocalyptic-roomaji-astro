@@ -164,7 +164,7 @@
   }
 
   #title {
-    @apply text-4xl xl:text-5xl font-extralight text-balance text-center font-title;
+    @apply text-4xl xl:text-5xl font-[250] text-balance text-center font-title;
   }
 
   h2 {
