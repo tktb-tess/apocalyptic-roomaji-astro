@@ -1,7 +1,7 @@
 ---
 layout: ../layouts/BaseLayout.astro
 title: 例文集
-desc: れいぶん♡
+description: れいぶん♡
 ---
 
 [戻る](/.)

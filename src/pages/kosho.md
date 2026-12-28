@@ -1,16 +1,12 @@
 ---
 layout: ../layouts/BaseLayout.astro
 title: 「こうしょう」の書き分け
-desc: こうしょうって200種類あるねん
+description: こうしょうって200種類あるねん
 ---
-
-
 
 [戻る](/.)
 
 歴史的仮名遣と大して変わらん。
-
-
 
 | こうしょう | 終ロ表記  | 中古音 (Baxter表記) |
 | ---------- | --------- | ------------------- |
@@ -59,4 +55,3 @@ desc: こうしょうって200種類あるねん
 | 鴻鐘       | koğsyoğ   | huwng tsyowng       |
 | 洪昇       | koğsyoğ   | huwng sying         |
 | 哄笑       | koğsyeu   | huwngH sjewH        |
-

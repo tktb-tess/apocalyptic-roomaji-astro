@@ -16,14 +16,13 @@
 
 @theme {
   --font-sans:
-    'inter-variable', 'Arial', 'Helvetica Neue', 'noto-sans-jp',
-    'BIZ UDPGothic', 'Hiragino Kaku Gothic ProN', 'Hiragino Sans', sans-serif,
-    'Segoe UI', 'Yu Gothic UI';
+    'inter-variable', 'Arial', 'Helvetica Neue', 'noto-sans-jp', 'BIZ UDPGothic',
+    'Hiragino Kaku Gothic ProN', 'Hiragino Sans', sans-serif, 'Segoe UI', 'Yu Gothic UI';
 
   --font-title:
-    'inter-variable', 'Arial', 'Helvetica Neue', 'noto-sans-jp-for-title',
-    'Noto Sans JP', 'BIZ UDPGothic', 'Hiragino Kaku Gothic ProN',
-    'Hiragino Sans', sans-serif, 'Segoe UI', 'Yu Gothic UI';
+    'inter-variable', 'Arial', 'Helvetica Neue', 'noto-sans-jp-for-title', 'Noto Sans JP',
+    'BIZ UDPGothic', 'Hiragino Kaku Gothic ProN', 'Hiragino Sans', sans-serif, 'Segoe UI',
+    'Yu Gothic UI';
 
   --color-body: light-dark(var(--color-slate-100), var(--color-slate-900));
   --color-main: Canvas;
@@ -60,10 +59,7 @@
     minmax(min(calc(var(--spacing) * --value(integer)), 100%), 1fr)
   );
 
-  grid-template-columns: repeat(
-    auto-fill,
-    minmax(min(--value([*]), 100%), 1fr)
-  );
+  grid-template-columns: repeat(auto-fill, minmax(min(--value([*]), 100%), 1fr));
 }
 
 @utility grid-auto-fit-* {

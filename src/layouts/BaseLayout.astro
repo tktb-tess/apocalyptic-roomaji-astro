@@ -1,24 +1,20 @@
 ---
-import '../styles/global.css';
+import '$/styles/global.css';
 import type { MarkdownLayoutProps } from 'astro';
-import Head from '../components/Head.astro';
+import Head from '$/components/Head.astro';
+import type { PageData } from '$/modules/decl';
 
-type Props = MarkdownLayoutProps<{
-  title: string;
-  desc: string;
-}>;
+type Props = MarkdownLayoutProps<PageData>;
 
-const { desc, title } = Astro.props.frontmatter;
+const { description, title } = Astro.props.frontmatter;
 const path = Astro.originPathname;
 ---
 
-<html lang='ja'>
-  <Head {title} {path} description={desc} />
+<html lang="ja">
+  <Head {title} {path} {description} />
   <body>
     <header>
-      <h1 id='title'>
-        {title}
-      </h1>
+      <h1 id="title">{title}</h1>
     </header>
     <aside class="lside"></aside>
     <main>

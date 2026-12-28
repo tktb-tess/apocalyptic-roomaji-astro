@@ -1,13 +1,9 @@
 ---
-layout: ../layouts/BaseLayout.astro
+layout: $/layouts/BaseLayout.astro
 title: 形容詞
-desc: けーよーしー
+description: けーよーしー
 ---
-
-
 
 [戻る](/.)
 
-
 工事中……
-

@@ -5,7 +5,15 @@
     "noUncheckedIndexedAccess": true,
     "isolatedModules": true,
     "erasableSyntaxOnly": true,
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "noPropertyAccessFromIndexSignature": true,
+    "exactOptionalPropertyTypes": true,
+    "allowJs": true,
+    "checkJs": true,
+    "paths": {
+      "$/*": ["./src/*"]
+    }
   },
-  "include": [".astro/types.d.ts", "**/*"],
-  "exclude": ["dist"]
+  "include": ["src", "plugin", "*.config.ts", "astro.config.mjs"]
 }

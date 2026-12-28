@@ -58,8 +58,8 @@ const tcHandler = (tc: Mdast.TableCell, tag: 'td' | 'th') => {
       return Number.isFinite(n) && n >= 0 ? n : 1;
     };
 
-    const rowspan = parse(ph.attributes?.r ?? '1');
-    const colspan = parse(ph.attributes?.c ?? '1');
+    const rowspan = parse(ph.attributes?.['r'] ?? '1');
+    const colspan = parse(ph.attributes?.['c'] ?? '1');
 
     if (rowspan === 0 || colspan === 0) {
       return null;
@@ -82,18 +82,14 @@ export const tableHandler: Handler = (_, node: Mdast.Table) => {
     throw TypeError('unexpected: `head` is undefined');
   }
 
-  const ths = head.children
-    .map((th) => tcHandler(th, 'th'))
-    .filter((e) => e != null);
+  const ths = head.children.map((th) => tcHandler(th, 'th')).filter((e) => e != null);
 
   const cond = ths.some((th) => th.children.length > 0);
 
   const thead = cond ? h('thead', h('tr', ths)) : null;
 
   const bodyTrs = body.map((row) => {
-    const children = row.children
-      .map((td) => tcHandler(td, 'td'))
-      .filter((e) => e != null);
+    const children = row.children.map((td) => tcHandler(td, 'td')).filter((e) => e != null);
 
     return h('tr', children);
   });

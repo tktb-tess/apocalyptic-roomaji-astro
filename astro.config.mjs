@@ -1,4 +1,3 @@
-// @ts-check
 import { defineConfig } from 'astro/config';
 import tailwindcss from '@tailwindcss/vite';
 import remarkDirective from 'remark-directive';
@@ -6,7 +5,7 @@ import remarkToc from 'remark-toc';
 import { unified } from '@astrojs/markdown-remark';
 import * as H from './plugin/handlers';
 
-const processor = unified({
+const mdProcessor = unified({
   remarkPlugins: [remarkDirective, [remarkToc, { heading: '目次' }]],
   remarkRehype: {
     handlers: {
@@ -18,10 +17,11 @@ const processor = unified({
 
 // https://astro.build/config
 export default defineConfig({
+  site: 'https://shuuro.tktb-tess.dev',
   output: 'static',
   trailingSlash: 'always',
   vite: { plugins: [tailwindcss()] },
   build: { inlineStylesheets: 'never' },
   server: { port: 8000 },
-  markdown: { processor },
+  markdown: { processor: mdProcessor },
 });
