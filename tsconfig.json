@@ -5,7 +5,10 @@
     "noUncheckedIndexedAccess": true,
     "isolatedModules": true,
     "erasableSyntaxOnly": true,
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "allowJs":true,
+    "checkJs": true
   },
-  "include": [".astro/types.d.ts", "**/*"],
-  "exclude": ["dist"]
+  "include": ["src", "plugin", "*.config.ts", "astro.config.mjs"]
 }
